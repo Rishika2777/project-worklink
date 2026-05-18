@@ -11,9 +11,9 @@ __v0_jsx-dev-runtime.ts
 
 # Common ignores
 node_modules
-pnpm-lock.yaml
 dist/
 .next/
+pnpm-lock.yaml
 .DS_Store
 .env
 .env.*
