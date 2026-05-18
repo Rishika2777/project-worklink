@@ -2,6 +2,9 @@
   "name": "my-project",
   "version": "0.1.0",
   "private": true,
+  "engines": {
+    "node": ">=20"
+  },
   "scripts": {
     "dev": "vite",
     "dev:safe": "node --max-old-space-size=4096 ./node_modules/vite/bin/vite.js",
